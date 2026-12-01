@@ -9,6 +9,7 @@
   --green-deep: #f3eee5;
   --sage: #8aab8e;
   --sand: #c4a87a;
+  --blush: #d8a7b1;
   --shadow: 0 20px 60px rgba(0, 0, 0, 0.28);
   --radius: 24px;
   --container: min(1140px, calc(100% - 2.5rem));
@@ -19,7 +20,7 @@
 html { scroll-behavior: smooth; }
 body {
   margin: 0;
-  font-family: "Manrope", system-ui, -apple-system, sans-serif;
+  font-family: "Lora", Georgia, serif;
   color: var(--ink);
   background: var(--bg);
   line-height: 1.65;
@@ -46,7 +47,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 .ambient-b {
   width: 420px; height: 420px;
   bottom: 10%; left: -120px;
-  background: rgba(196, 168, 122, 0.08);
+  background: rgba(216, 167, 177, 0.10);
 }
 
 .container { width: var(--container); margin-inline: auto; }
@@ -71,10 +72,10 @@ ul { margin: 0; padding: 0; list-style: none; }
   content: "";
   width: 28px;
   height: 1px;
-  background: var(--sand);
+  background: linear-gradient(90deg, var(--blush), var(--sand));
 }
 h1, h2, h3 {
-  font-family: "Cormorant Garamond", Georgia, serif;
+  font-family: "Playfair Display", Georgia, serif;
   font-weight: 600;
   line-height: 1.08;
   letter-spacing: -0.02em;
@@ -241,8 +242,8 @@ h3 { font-size: 1.7rem; margin-bottom: 0.75rem; }
   position: absolute;
   top: -1.5rem; right: -1.5rem;
   width: 140px; height: 140px;
-  border-top: 1px solid rgba(196,168,122,0.7);
-  border-right: 1px solid rgba(196,168,122,0.7);
+  border-top: 1px solid rgba(216,167,177,0.55);
+  border-right: 1px solid rgba(216,167,177,0.55);
   border-radius: 0 32px 0 0;
 }
 .portrait {
@@ -271,8 +272,8 @@ h3 { font-size: 1.7rem; margin-bottom: 0.75rem; }
 .dot {
   width: 8px; height: 8px;
   border-radius: 50%;
-  background: var(--sage);
-  box-shadow: 0 0 0 4px rgba(122,158,126,0.2);
+  background: var(--blush);
+  box-shadow: 0 0 0 4px rgba(216,167,177,0.18);
 }
 
 /* About */
