@@ -7,7 +7,7 @@
   <title>À propos — Mendrika Ny Arinosy</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -36,37 +36,44 @@
   <main class="page-main">
     <section class="section container" id="apropos">
       <div class="section-grid about-grid">
+
         <div class="about-image reveal">
-          <img src="assets/about.jpg" alt="Mendrika Ny Arinosy" width="1024" height="768" loading="lazy">
-          <div class="about-card">
-            <p class="about-card-label">Profil</p>
-            <p class="about-card-text">Rigoureuse, dynamique et motivée à contribuer à des projets scientifiques et techniques.</p>
-          </div>
-          <div class="about-contact">
-      <details class="contact-collapse reveal" id="contact" open>
-        <summary class="contact-collapse-summary">
-          <span class="contact-collapse-title"><span class="eyebrow" style="margin:0">Contact</span></span>
-          <span class="contact-collapse-hint" aria-hidden="true">Réduire / Développer</span>
-        </summary>
-        <div class="contact-collapse-body">
-          <div class="contact-collapse-grid">
-            <a class="contact-item" href="mailto:mendrikairintsoa@yahoo.com">
-              <strong>Email</strong><span>mendrikairintsoa@yahoo.com</span>
-            </a>
-            <a class="contact-item" href="tel:+33750010760">
-              <strong>Téléphone</strong><span>07 50 01 07 60</span>
-            </a>
-            <a class="contact-item" href="https://www.linkedin.com/in/mendrika-ny-arinosy-8593022b" target="_blank" rel="noopener">
-              <strong>LinkedIn</strong><span>mendrika-ny-arinosy</span>
-            </a>
-            <div class="contact-item">
-              <strong>Localisation</strong><span>France</span>
+          <!-- Photo + carte Profil (la carte se superpose uniquement à la photo) -->
+          <div class="about-photo">
+            <img src="assets/about.jpg" alt="Mendrika Ny Arinosy" width="1024" height="768" loading="lazy">
+            <div class="about-card">
+              <p class="about-card-label">Profil</p>
+              <p class="about-card-text">Rigoureuse, dynamique et motivée à contribuer à des projets scientifiques et techniques.</p>
             </div>
           </div>
-        </div>
-      </details>
+
+          <!-- Contact : en dehors de .about-photo, donc sans chevauchement -->
+          <div class="about-contact">
+            <details class="contact-collapse" id="contact" open>
+              <summary class="contact-collapse-summary">
+                <span class="contact-collapse-title"><span class="eyebrow" style="margin:0">Contact</span></span>
+                <span class="contact-collapse-hint" aria-hidden="true">Réduire / Développer</span>
+              </summary>
+              <div class="contact-collapse-body">
+                <div class="contact-collapse-grid">
+                  <a class="contact-item" href="mailto:mendrikairintsoa@yahoo.com">
+                    <strong>Email</strong><span>mendrikairintsoa@yahoo.com</span>
+                  </a>
+                  <a class="contact-item" href="tel:+33750010760">
+                    <strong>Téléphone</strong><span>07 50 01 07 60</span>
+                  </a>
+                  <a class="contact-item" href="https://www.linkedin.com/in/mendrika-ny-arinosy-8593022b" target="_blank" rel="noopener">
+                    <strong>LinkedIn</strong><span>mendrika-ny-arinosy</span>
+                  </a>
+                  <div class="contact-item">
+                    <strong>Localisation</strong><span>France</span>
+                  </div>
+                </div>
+              </div>
+            </details>
           </div>
         </div>
+
         <div class="about-copy reveal">
           <p class="eyebrow">À propos</p>
           <h2>Chimie, précision <span class="accent">&amp; curiosité.</span></h2>
@@ -95,9 +102,9 @@
             </div>
           </div>
         </div>
+
       </div>
     </section>
-
   </main>
 
   <footer class="site-footer">
