@@ -54,7 +54,7 @@
         </div>
       </div>
       <div class="hero-actions reveal">
-        <a class="btn btn-primary" href="assets/cv.jpeg" target="_blank" rel="noopener">Voir le CV</a>
+        <a class="btn btn-primary" href="assets/cv.jpeg" data-cv-open>Voir le CV</a>
         <a class="btn btn-ghost" href="apropos.html#contact">Me contacter</a>
       </div>
       <div class="hero-stats reveal">
@@ -82,6 +82,14 @@
       <p class="footer-note">Portfolio — Chimie séparative, matériaux et procédés.</p>
     </div>
   </footer>
+
+  <div class="cv-modal" id="cv-modal" role="dialog" aria-modal="true" aria-label="CV de Mendrika Ny Arinosy" aria-hidden="true">
+    <div class="cv-modal-backdrop" data-cv-close></div>
+    <div class="cv-modal-panel" role="document">
+      <button class="cv-modal-close" type="button" data-cv-close aria-label="Fermer le CV">&times;</button>
+      <img src="assets/cv.jpeg" alt="CV de Mendrika Ny Arinosy">
+    </div>
+  </div>
 
   <script src="script.js"></script>
 </body>

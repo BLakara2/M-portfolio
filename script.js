@@ -53,3 +53,36 @@ if ('IntersectionObserver' in window) {
 } else {
   reveals.forEach((el) => el.classList.add('visible'));
 }
+
+// Modal CV : affiche le CV sur place, sans redirection
+const cvModal = document.getElementById('cv-modal');
+if (cvModal) {
+  const closeButton = cvModal.querySelector('.cv-modal-close');
+  let lastFocused = null;
+
+  const openCv = (event) => {
+    event.preventDefault();
+    lastFocused = event.currentTarget;
+    cvModal.classList.add('is-open');
+    cvModal.setAttribute('aria-hidden', 'false');
+    document.body.classList.add('cv-modal-open');
+    closeButton?.focus();
+  };
+
+  const closeCv = () => {
+    cvModal.classList.remove('is-open');
+    cvModal.setAttribute('aria-hidden', 'true');
+    document.body.classList.remove('cv-modal-open');
+    lastFocused?.focus();
+  };
+
+  document.querySelectorAll('[data-cv-open]').forEach((link) => {
+    link.addEventListener('click', openCv);
+  });
+  cvModal.querySelectorAll('[data-cv-close]').forEach((el) => {
+    el.addEventListener('click', closeCv);
+  });
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && cvModal.classList.contains('is-open')) closeCv();
+  });
+}
