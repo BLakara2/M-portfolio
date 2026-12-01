@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Expériences, projets et formation de Mendrika Ny Arinosy.">
+  <title>Parcours — Mendrika Ny Arinosy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient ambient-a" aria-hidden="true"></div>
+  <div class="ambient ambient-b" aria-hidden="true"></div>
+
+  <header class="site-header" id="site-header">
+    <nav class="nav container">
+      <a class="brand" href="index.html" aria-label="Accueil Mendrika Ny Arinosy">
+        <span class="brand-mark">M</span>
+        <span class="brand-name">Mendrika</span>
+      </a>
+      <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Ouvrir le menu">
+        <span></span><span></span>
+      </button>
+      <div class="nav-menu" id="nav-menu">
+        <a href="index.html">Accueil</a>
+        <a href="apropos.html">À propos</a>
+        <a href="competences.html">Compétences</a>
+        <a href="parcours.html" class="active">Parcours</a>
+        <a href="apropos.html#contact" class="nav-cta">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="page-main">
+    <section class="section container" id="experiences">
+      <div class="section-head reveal">
+        <p class="eyebrow">Parcours</p>
+        <h2>Expériences <span class="accent">&amp; projets.</span></h2>
+        <p class="section-lead">Des expériences en laboratoire, en contrôle qualité et des projets académiques en chimie des matériaux.</p>
+      </div>
+      <div class="projects-grid">
+        <article class="project-card reveal">
+          <div class="project-num">Exp.</div>
+          <h3>SEPR Saint-Gobain — Alternance</h3>
+          <p>Analyse des traces élémentaires (ICP-OES, XRF), pyrohydrolyse, chromatographie ionique, analyses carbone/soufre, contrôles physico-chimiques et conformité aux cahiers des charges.</p>
+          <ul class="tags"><li>2024 – 2026</li><li>Le Pontet</li><li>Laboratoire</li></ul>
+        </article>
+        <article class="project-card reveal">
+          <div class="project-num">M1</div>
+          <h3>Synthèse de solutions solides (Ce,Nd)O₂₋ₓ</h3>
+          <p>Recherche bibliographique, préparation des échantillons, mise en œuvre du protocole de synthèse par voie humide et caractérisation des matériaux obtenus.</p>
+          <ul class="tags"><li>Master 1</li><li>Synthèse</li><li>Caractérisation</li></ul>
+        </article>
+        <article class="project-card reveal">
+          <div class="project-num">BUT</div>
+          <h3>Diffraction des Rayons X &amp; Béton innovant</h3>
+          <p>Maîtrise des paramètres d’acquisition DRX, interprétation de diffractogrammes, et développement d’un béton innovant avec analyses par extraction, centrifugation et IR.</p>
+          <ul class="tags"><li>DRX</li><li>IR</li><li>Formulation</li></ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="formations">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Formation</p>
+          <h2>Parcours <span class="accent">académique.</span></h2>
+        </div>
+        <div class="projects-grid">
+          <article class="project-card reveal">
+            <div class="project-num">2026</div>
+            <h3>Master 1 Chimie séparative, matériaux et procédés</h3>
+            <p>Université de Montpellier, Campus Triolet — Mat P2.</p>
+            <ul class="tags"><li>Sept. 2026</li><li>Montpellier</li></ul>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-num">2023</div>
+            <h3>BUT Chimie — Analyse, contrôle qualité, environnement</h3>
+            <p>IUT Aix-Marseille Université, site Marseille — formation en alternance.</p>
+            <ul class="tags"><li>2023 – 2026</li><li>Alternance</li></ul>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-num">2022</div>
+            <h3>Baccalauréat — Physique-Chimie, SVT</h3>
+            <p>Lycée Sévigné, Marseille 13013 — Mention Assez-bien.</p>
+            <ul class="tags"><li>2022 – 2023</li><li>Mention AB</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="cv">
+      <div class="cv-block reveal">
+        <div>
+          <p class="eyebrow">Curriculum Vitae</p>
+          <h2>Consulter <span class="accent">mon CV.</span></h2>
+          <p class="section-lead">Retrouvez le détail de mon parcours, mes compétences techniques et mes expériences en laboratoire.</p>
+        </div>
+        <a class="btn btn-primary" href="assets/CV-Mendrika-Chimie.pdf" target="_blank" rel="noopener">Voir le CV</a>
+      </div>
+    </section>
+
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Mendrika Ny Arinosy. Tous droits réservés.</p>
+      <p class="footer-note">Portfolio — Chimie séparative, matériaux et procédés.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="À propos de Mendrika Ny Arinosy, étudiante en Master 1 Chimie séparative, matériaux et procédés.">
+  <title>À propos — Mendrika Ny Arinosy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient ambient-a" aria-hidden="true"></div>
+  <div class="ambient ambient-b" aria-hidden="true"></div>
+
+  <header class="site-header" id="site-header">
+    <nav class="nav container">
+      <a class="brand" href="index.html" aria-label="Accueil Mendrika Ny Arinosy">
+        <span class="brand-mark">M</span>
+        <span class="brand-name">Mendrika</span>
+      </a>
+      <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Ouvrir le menu">
+        <span></span><span></span>
+      </button>
+      <div class="nav-menu" id="nav-menu">
+        <a href="index.html">Accueil</a>
+        <a href="apropos.html" class="active">À propos</a>
+        <a href="competences.html">Compétences</a>
+        <a href="parcours.html">Parcours</a>
+        <a href="apropos.html#contact" class="nav-cta">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="page-main">
+    <section class="section container" id="apropos">
+      <div class="section-grid about-grid">
+        <div class="about-image reveal">
+          <img src="assets/about.jpg" alt="Mendrika Ny Arinosy" width="1024" height="768" loading="lazy">
+          <div class="about-card">
+            <p class="about-card-label">Profil</p>
+            <p class="about-card-text">Rigoureuse, dynamique et motivée à contribuer à des projets scientifiques et techniques.</p>
+          </div>
+          <div class="about-contact">
+      <details class="contact-collapse reveal" id="contact" open>
+        <summary class="contact-collapse-summary">
+          <span class="contact-collapse-title"><span class="eyebrow" style="margin:0">Contact</span></span>
+          <span class="contact-collapse-hint" aria-hidden="true">Réduire / Développer</span>
+        </summary>
+        <div class="contact-collapse-body">
+          <div class="contact-collapse-grid">
+            <a class="contact-item" href="mailto:mendrikairintsoa@yahoo.com">
+              <strong>Email</strong><span>mendrikairintsoa@yahoo.com</span>
+            </a>
+            <a class="contact-item" href="tel:+33750010760">
+              <strong>Téléphone</strong><span>07 50 01 07 60</span>
+            </a>
+            <a class="contact-item" href="https://www.linkedin.com/in/mendrika-ny-arinosy-8593022b" target="_blank" rel="noopener">
+              <strong>LinkedIn</strong><span>mendrika-ny-arinosy</span>
+            </a>
+            <div class="contact-item">
+              <strong>Localisation</strong><span>France</span>
+            </div>
+          </div>
+        </div>
+      </details>
+          </div>
+        </div>
+        <div class="about-copy reveal">
+          <p class="eyebrow">À propos</p>
+          <h2>Chimie, précision <span class="accent">&amp; curiosité.</span></h2>
+          <p>
+            Étudiante en Master 1 Chimie séparative, matériaux et procédés à l’Université de Montpellier,
+            je souhaite mettre en pratique mes compétences en caractérisation des matériaux, procédés de
+            séparation et analyse physico-chimique.
+          </p>
+          <p>
+            Dotée d’une expérience en laboratoire acquise en alternance chez SEPR Saint-Gobain, je maîtrise
+            des techniques d’analyse, de préparation d’échantillons et de contrôle qualité, avec un bon
+            esprit d’équipe et le sens de la rigueur.
+          </p>
+          <div class="about-details">
+            <div class="detail">
+              <span class="detail-label">Localisation</span>
+              <span class="detail-value">France</span>
+            </div>
+            <div class="detail">
+              <span class="detail-label">Permis</span>
+              <span class="detail-value">Permis B</span>
+            </div>
+            <div class="detail">
+              <span class="detail-label">Langues</span>
+              <span class="detail-value">Malgache, Français, Anglais</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Mendrika Ny Arinosy. Tous droits réservés.</p>
+      <p class="footer-note">Portfolio — Chimie séparative, matériaux et procédés.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
